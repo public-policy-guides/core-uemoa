@@ -1,5 +1,7 @@
 # Backlog — core-uemoa (`ppg_core_uemoa`)
 
+> **Gelé le 27/12/2026** : ce backlog continue dans `core/docs/notes/regions/uemoa/backlog.md` (core #282, #292).
+
 Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (section « État »).
 
 ## Fait

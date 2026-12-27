@@ -1,5 +1,10 @@
 # ppg-core-uemoa (paquet `ppg_core_uemoa`, dépôt `public-policy-guides/core-uemoa`)
 
+> **Dépôt gelé (27/12/2026, SOC-22, décision Q148 d).** Le code, les notes et l'agent juriste ont été fondus dans
+> [core](https://github.com/public-policy-guides/core) : `ppg_core.regions.uemoa`, `ppg_core.regions.aof`,
+> `ppg_core.undata_pib`, notes sous `docs/notes/regions/uemoa/`, sous-socle `regions/uemoa/` (core #280, #282, #284,
+> #292). Aucun changement ne se fait plus ici ; le dépôt sera archivé après la migration des guides.
+
 Couche **régionale UEMOA** des guides de politiques publiques (*Public Policy Guides*). Elle porte ce qui est commun aux pays de
 l'Union (Sénégal, Côte d'Ivoire, Mali, et demain Bénin, Burkina Faso, Niger, Togo, Guinée-Bissau)
 et propre à leurs institutions régionales (BCEAO), sans rien de national.
