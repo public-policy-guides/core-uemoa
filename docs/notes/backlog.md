@@ -238,6 +238,11 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
   https://www.afd.fr/en/research-projects/fiscal-incidence-analysis. À comparer à la reprise d'OUT-06 : ordres de
   grandeur, taux effectifs de TVA, informalité, traitement des pensions.
 
+- 27/12 (roadmap) : **Q134 a** (fiches « données » par pays dans roadmap/docs/notes/donnees/<pays>/) : sans objet ici,
+  core-uemoa est régional et n'a aucune note d'analyse de lot d'enquête (vérifié : docs/notes ne contient que TEC, TVA,
+  recettes, pacte, comptes nationaux, UNdata, migration). **Q135 d** (nettoyer AGENTS.md) : sans objet, le dépôt n'a ni
+  AGENTS.md ni CLAUDE.md (jamais versionnés) ; README = documentation du paquet, sans consigne en doublon.
+
 ## Décisions prises
 
 - 26/12, décision de l'utilisateur (recommandations retenues) :
