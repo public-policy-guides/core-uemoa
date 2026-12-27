@@ -243,6 +243,14 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
   recettes, pacte, comptes nationaux, UNdata, migration). **Q135 d** (nettoyer AGENTS.md) : sans objet, le dépôt n'a ni
   AGENTS.md ni CLAUDE.md (jamais versionnés) ; README = documentation du paquet, sans consigne en doublon.
 
+- 27/12 (roadmap) : **Q148 d / SOC-22** : core-uemoa sera fondu dans core (code sous `ppg_core.regions.uemoa`,
+  informations régionales dans un fichier de core, champ `region`), après SOC-21, puis archivé. **Gel** : aucun nouveau
+  développement structurant ici, correctifs seulement ; core sollicitera cette session pour la migration. Note :
+  `roadmap/docs/notes/architecture-socles-regionaux.md`.
+- 27/12 (senegal) : openfisca-senegal 0.29.21 publiée (#154, références datées, aucune valeur changée) ; le guide
+  déclare `[modele]` dans socle.toml. Rien à faire ici (aucune dépendance au modèle).
+- 27/12 matin, veille : liste des BO toujours close au n° 126 ; n° 127-128 en 404 (acte du pacte du 22/10/2026 absent).
+
 ## Décisions prises
 
 - 26/12, décision de l'utilisateur (recommandations retenues) :
