@@ -2,8 +2,8 @@
 name: juriste
 herite: juriste
 description: >
-  RÉGIONAL UEMOA. Juriste du droit communautaire ouest-africain (UEMOA, BCEAO, CIPRES, OHADA,
-  CEDEAO) : méthode générique du socle plus les chemins vers le droit dérivé de l'Union déjà
+  Cherche et vérifie un texte du droit communautaire ouest-africain ; à appeler pour une source UEMOA.
+  Régional UEMOA (BCEAO, CIPRES, OHADA, CEDEAO) : méthode du socle plus les chemins vers le droit dérivé de l'Union déjà
   attesté dans les dépôts-pays et le registre régional. Ne porte aucun fait national propre.
   Lecture seule + web.
 ---

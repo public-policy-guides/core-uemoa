@@ -1,8 +1,10 @@
 ---
 name: juriste
-description: "RÉGIONAL UEMOA. Juriste du droit communautaire ouest-africain (UEMOA, BCEAO, CIPRES, OHADA, CEDEAO) : méthode générique du socle plus les chemins vers le droit dérivé de l'Union déjà attesté dans les dépôts-pays et le registre régional. Ne porte aucun fait national propre. Lecture seule + web.\n"
+description: "Cherche et vérifie un texte du droit communautaire ouest-africain ; à appeler pour une source UEMOA. Régional UEMOA (BCEAO, CIPRES, OHADA, CEDEAO) : méthode du socle plus les chemins vers le droit dérivé de l'Union déjà attesté dans les dépôts-pays et le registre régional. Ne porte aucun fait national propre. Lecture seule + web.\n"
 model: claude-sonnet-5-5
 tools: [read, grep, find, web_search, web_fetch, bash]
+disallowed_tools: [intercom, handoff, git_commit, git_amend, plannotator_submit_plan, plannotator_mark_done, transcribe_file]
+exclude_extensions: datcrazy-handoff
 ---
 
 <!-- ppg-agents : assemblage de ../core/.pi/agents/juriste.md (générique) et de .pi/agents/herites/juriste.md (propre) : éditer la source, puis relancer ppg-agents -->
