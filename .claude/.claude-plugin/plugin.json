@@ -1,5 +1,5 @@
 {
   "name": "core-uemoa",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Agents génériques de core-uemoa (généré par ppg-agents depuis .pi/agents/*.md : ne pas éditer)"
 }
